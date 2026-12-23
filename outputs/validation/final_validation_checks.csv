@@ -1,0 +1,25 @@
+metric,actual,expected,status
+Raw rows,340249.0,340249.0,PASS
+Cleaned orders,316981.0,316981.0,PASS
+Remaining duplicate IDs,0.0,0.0,PASS
+Exact duplicates removed,1133.0,1133.0,PASS
+Additional duplicate rows,2569.0,2569.0,PASS
+Raw UTC rows,102224.0,102224.0,PASS
+Post-launch orders,173726.0,173726.0,PASS
+Night orders,29343.0,29343.0,PASS
+Day orders,144383.0,144383.0,PASS
+Night AOV,475.07597246361985,475.08,PASS
+Day AOV,575.3007707278558,575.3,PASS
+Night on-time rate,80.31216985311659,80.31,PASS
+Day on-time rate,66.58401612378188,66.58,PASS
+Night refund rate,2.7187524107068244,2.72,PASS
+Day refund rate,1.8103980846462957,1.81,PASS
+Night repeat rate,85.71587867975022,85.72,PASS
+Night contribution margin,-631513.4296,-631513.43,PASS
+Day contribution margin,14030313.7592,14030313.76,PASS
+Night margin per order,-21.521774515216578,-21.52,PASS
+Day margin per order,97.17427785265578,97.17,PASS
+Fixed night operating cost,2060800.0,2060800.0,PASS
+Night order share,16.890390615106547,16.89,PASS
+Forecast orders,14152.0,14152.0,PASS
+Forecast contribution margin,-341162.2448491303,-341162.24,PASS

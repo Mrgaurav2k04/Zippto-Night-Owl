@@ -1,0 +1,55 @@
+# API keys and private credentials
+.streamlit/secrets.toml
+secrets.toml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw and processed datasets
+/data/raw/
+/data/processed/
+*.zip
+
+# Local databases
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and operating system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Ignore analytical exports by default
+/outputs/*
+
+# Retain public aggregate results
+!/outputs/business_answers.md
+!/outputs/business_answers.csv
+!/outputs/business_questions/
+!/outputs/validation/
+!/outputs/data_quality_report.csv
+!/outputs/cleaning_summary.json
+
+# Dashboard aggregate analytical files
+/dashboard/data/*
+!/dashboard/data/*.csv
+!/dashboard/data/*.json

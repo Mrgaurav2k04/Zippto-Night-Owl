@@ -1,0 +1,10 @@
+{
+    "validation_checks": 24,
+    "passed": 24,
+    "failed": 0,
+    "duplicate_timestamp_conflicts": 0,
+    "duplicate_material_conflict_columns": [],
+    "duplicate_audit_requires_review": false,
+    "forecast_validation_passed": true,
+    "validation_status": "PASSED"
+}

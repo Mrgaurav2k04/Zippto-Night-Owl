@@ -1,0 +1,10 @@
+issue,before,after,action
+Exact duplicate rows,1133,0,Retained first occurrence
+Additional duplicate order IDs,2569,0,Retained first occurrence in original file order
+Test orders,900,0,Excluded is_test=True
+Inconsistent city spellings,100969,0,Mapped aliases to canonical city names
+UTC timestamps requiring conversion,100886,0,Converted UTC to Asia/Kolkata
+Standalone refund rows,10005,0,Reconciled with original delivered orders
+Cancelled orders,8661,0,Excluded from delivered-order analysis
+Missing promo codes,259991,0,Replaced missing labels with NO_PROMO
+Discount exceeds GMV,0,0,Flagged and retained; no documented correction

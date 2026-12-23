@@ -1,0 +1,3 @@
+experiment_group,assigned_users,active_users,total_orders,orders_per_user,total_gmv,gmv_per_user,net_gmv_per_user,discount_per_user,active_rate_pct
+control,20902,17927,71362,3.4141,41237778.03,1972.9106,1938.3735,40.5344,85.7669
+free_delivery,21098,18317,71893,3.4076,41389622.73,1961.7794,1925.2889,40.2372,86.8187

@@ -1,0 +1,3 @@
+experiment_group,total_night_orders,gross_gmv,delivery_revenue,net_revenue,rider_cost,packaging_cost,variable_cm,allocated_fixed_cost,total_cm,cm_per_order,refund_adjusted_cm_per_order
+control,13589,6448561.05,339725.0,1725602.9902,788162.0,95123.0,842317.9902,955309.4748,-112991.4846,-8.3149,-11.1702
+free_delivery,15754,7491593.21,0.0,1610978.5802,913732.0,110278.0,586968.5802,1105490.5252,-518521.945,-32.9137,-35.7434

@@ -1,0 +1,2 @@
+population,metric,adopter_mean,non_adopter_mean,difference,ci_95_lower,ci_95_upper,p_value,significant_5pct
+Pre-launch active customers,day_order_change,-0.20308681672025725,-0.16073623941831466,-0.04235057730194258,-0.11014517294096228,0.025444018337077115,0.22079118337859932,False

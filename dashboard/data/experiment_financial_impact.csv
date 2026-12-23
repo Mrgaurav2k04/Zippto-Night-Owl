@@ -1,0 +1,2 @@
+treatment_users,estimated_incremental_orders,incremental_cm_per_user,incremental_cm_total,incremental_cm_ci_95_lower,incremental_cm_ci_95_upper,positive_volume_effect,negative_unit_margin_effect,waived_fee_equivalent
+21098,2037.5747,-12.4774,-263247.9042,-298651.646,-227844.1625,126299.6402,-389547.5444,393850

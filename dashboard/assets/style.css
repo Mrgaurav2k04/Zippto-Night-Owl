@@ -1,0 +1,629 @@
+
+/* ================================
+   GLOBAL DESIGN
+================================ */
+
+.stApp {
+    background: #090B13;
+    color: #F1F5F9;
+}
+
+.block-container {
+    max-width: 1600px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+h1, h2, h3 {
+    letter-spacing: -1px;
+    font-weight: 750;
+}
+
+
+/* ================================
+   SIDEBAR
+================================ */
+
+[data-testid="stSidebar"] {
+    background: #101421;
+    border-right: 1px solid #252C3D;
+}
+
+.brand {
+    color: #C9F755;
+    font-size: 36px;
+    letter-spacing: -2px;
+    font-weight: 850;
+}
+
+.brand-subtitle {
+    color: #94A3B8;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+
+/* ================================
+   HERO BANNER
+================================ */
+
+.hero-banner {
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 90% 10%,
+            rgba(167,139,250,0.22),
+            transparent 50%
+        ),
+        linear-gradient(
+            120deg,
+            #1B2236,
+            #111522
+        );
+
+    border: 1px solid #30384C;
+    border-radius: 26px;
+    padding: 32px;
+    margin-bottom: 24px;
+}
+
+.hero-kicker {
+    color: #A78BFA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero-title {
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 850;
+    letter-spacing: -2.5px;
+    line-height: 1.1;
+    color: #F8FAFC;
+    margin: 14px 0;
+}
+
+.hero-description {
+    color: #A7B1C5;
+    font-size: 15px;
+    max-width: 650px;
+}
+
+.accent {
+    color: #C9F755;
+}
+
+
+/* ================================
+   BENTO KPI CARDS
+================================ */
+
+.kpi-card {
+    min-height: 145px;
+    background: linear-gradient(
+        145deg,
+        #1B2030,
+        #111522
+    );
+
+    border: 1px solid #2B3244;
+    padding: 22px;
+    border-radius: 22px;
+
+    margin-bottom: 14px;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #C9F755;
+
+    box-shadow:
+        0 8px 30px rgba(201,247,85,0.07);
+}
+
+.kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #AAB4C8;
+}
+
+.kpi-value {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-top: 12px;
+    line-height: 1.2;
+}
+
+.kpi-description {
+    font-size: 11px;
+    color: #94A3B8;
+    margin-top: 10px;
+}
+
+.kpi-highlight {
+    background: #C9F755;
+    border: 1px solid #C9F755;
+    color: #101421;
+}
+
+.kpi-highlight .kpi-label,
+.kpi-highlight .kpi-description {
+    color: #34431A;
+}
+
+
+/* ================================
+   CHART CONTAINERS
+================================ */
+
+[data-testid="stPlotlyChart"] {
+
+    background: #131725;
+
+    border: 1px solid #252C3D;
+
+    border-radius: 20px;
+
+    padding: 10px;
+}
+
+
+/* ================================
+   BUSINESS INSIGHT PANEL
+================================ */
+
+.insight-card {
+
+    background: linear-gradient(
+        135deg,
+        #211C37,
+        #171728
+    );
+
+    border: 1px solid #3B3056;
+
+    border-left: 4px solid #A78BFA;
+
+    border-radius: 15px;
+
+    padding: 22px;
+
+    margin: 20px 0;
+
+    line-height: 1.6;
+}
+
+.insight-label {
+
+    color: #C4B5FD;
+
+    font-weight: 700;
+
+    font-size: 13px;
+
+    margin-bottom: 8px;
+}
+
+
+/* ================================
+   BUTTONS
+================================ */
+
+.stButton > button,
+.stDownloadButton > button {
+
+    background: #C9F755;
+
+    color: #101421;
+
+    border: none;
+
+    border-radius: 12px;
+
+    font-weight: 700;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+
+    background: #DDFA96;
+
+    color: #101421;
+}
+/* Improved layout spacing */
+
+.block-container {
+    padding-top: 4rem;
+}
+
+.hero-banner {
+    padding: 26px;
+    margin-bottom: 16px;
+}
+
+.kpi-card {
+    min-height: 120px;
+    padding: 18px;
+    margin-bottom: 4px;
+}
+
+.kpi-value {
+    margin-top: 8px;
+}
+
+/* Improve filter tag contrast */
+
+[data-baseweb="tag"] {
+    background-color: #C9F755 !important;
+    color: #101421 !important;
+}
+
+[data-baseweb="tag"] span {
+    color: #101421 !important;
+}
+
+[data-baseweb="tag"] svg {
+    color: #101421 !important;
+}
+
+/* ===================================
+   TOP NAVIGATION
+=================================== */
+
+[data-testid="stMain"]
+[data-testid="stRadio"]
+div[role="radiogroup"] {
+
+    background: #131725;
+
+    border: 1px solid #252C3D;
+
+    padding: 8px;
+
+    border-radius: 16px;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 14px;
+}
+
+
+[data-testid="stMain"]
+[data-testid="stRadio"]
+div[role="radiogroup"] label {
+
+    background: #181C2C;
+
+    border: 1px solid transparent;
+
+    border-radius: 11px;
+
+    padding: 10px 18px;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+[data-testid="stMain"]
+[data-testid="stRadio"]
+div[role="radiogroup"] label:hover {
+
+    background: #272D3F;
+
+    border-color: #A78BFA;
+
+    transform: translateY(-2px);
+}
+
+
+[data-testid="stMain"]
+[data-testid="stRadio"]
+div[role="radiogroup"] label:has(input:checked) {
+
+    background: #303D27;
+
+    border-color: #C9F755;
+}
+
+
+/* ===================================
+   ENTRANCE ANIMATIONS
+=================================== */
+
+@keyframes fadeSlideUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(14px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+}
+
+
+@keyframes softAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(0.98);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+}
+
+
+/* Animated page containers */
+
+[class*="st-key-view_"] {
+
+    animation:
+        fadeSlideUp 0.4s ease-out both;
+}
+
+
+/* Hero entrance */
+
+.hero-banner {
+
+    animation:
+        fadeSlideUp 0.5s ease-out both;
+}
+
+
+/* KPI entrance */
+
+.kpi-card {
+
+    animation:
+        softAppear 0.45s ease-out both;
+
+    transition:
+
+        transform 0.25s ease,
+
+        box-shadow 0.25s ease,
+
+        border-color 0.25s ease;
+}
+
+
+.kpi-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 12px 35px rgba(201,247,85,0.10);
+}
+
+
+/* Chart interaction */
+
+[data-testid="stPlotlyChart"] {
+
+    transition:
+
+        border-color 0.3s ease,
+
+        box-shadow 0.3s ease;
+}
+
+
+[data-testid="stPlotlyChart"]:hover {
+
+    border-color: #A78BFA;
+
+    box-shadow:
+        0 8px 25px rgba(167,139,250,0.07);
+}
+
+
+/* Insight entrance */
+
+.insight-card {
+
+    animation:
+        fadeSlideUp 0.5s ease-out both;
+}
+
+
+/* Respect accessibility preferences */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+    }
+}
+/* ========================================================
+   NIGHTOWL AI — CHAT INTERFACE
+   ======================================================== */
+
+.owl-ai-hero {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 26px;
+
+    padding: 40px;
+
+    margin-bottom: 18px;
+
+    border-radius: 28px;
+
+    background:
+
+        radial-gradient(
+            ellipse at top right,
+            rgba(167, 139, 250, 0.18),
+            transparent 60%
+        ),
+
+        linear-gradient(
+            135deg,
+            #192031,
+            #10121D
+        );
+
+    border: 1px solid rgba(167, 139, 250, 0.2);
+
+}
+
+.owl-ai-mark {
+
+    width: 84px;
+
+    height: 84px;
+
+    min-width: 84px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #C9F755;
+
+    color: #101421;
+
+    font-size: 44px;
+
+    border-radius: 24px;
+
+    box-shadow: 0 0 35px rgba(201, 247, 85, 0.16);
+
+}
+
+.owl-ai-title {
+
+    font-size: clamp(30px, 4vw, 52px);
+
+    font-weight: 850;
+
+    letter-spacing: -2px;
+
+    line-height: 1.1;
+
+    color: #F8FAFC;
+
+}
+
+.owl-ai-title span {
+
+    color: #C9F755;
+
+}
+
+.owl-ai-description {
+
+    color: #A5ADBE;
+
+    margin-top: 12px;
+
+    font-size: 16px;
+
+}
+
+/* Chat message cards */
+
+[data-testid="stChatMessage"] {
+
+    background: #151927 !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    border-radius: 18px;
+
+    padding: 18px;
+
+    margin-bottom: 14px;
+
+}
+
+/* Chat input */
+
+[data-testid="stChatInput"] {
+
+    border-radius: 20px;
+
+}
+
+[data-testid="stChatInput"] textarea {
+
+    font-size: 15px !important;
+
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 600px) {
+
+    .owl-ai-hero {
+
+        padding: 22px;
+
+        gap: 16px;
+
+    }
+
+    .owl-ai-mark {
+
+        width: 55px;
+
+        height: 55px;
+
+        min-width: 55px;
+
+        font-size: 28px;
+
+        border-radius: 16px;
+
+    }
+
+    .owl-ai-description {
+
+        font-size: 13px;
+
+    }
+
+}

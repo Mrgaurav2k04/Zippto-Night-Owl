@@ -1,0 +1,4 @@
+scenario,expected_orders,expected_variable_cm,fixed_store_cost,expected_total_cm,expected_cm_per_order,cm_change_vs_observed
+Observed experiment,29343.0,1429286.5704,2060800.0,-631513.4296,-21.5218,0.0
+All customers pay delivery fee,27305.4253,1692534.4746,2060800.0,-368265.5254,-13.4869,263247.9042
+All customers receive free delivery,31361.6457,1168484.234,2060800.0,-892315.766,-28.4525,-260802.3364

@@ -1,0 +1,19 @@
+{
+    "selected_model": "Moving Average",
+    "historical_days": 56,
+    "historical_night_orders": 29343,
+    "forecast_days": 28,
+    "forecast_start": "2026-11-23",
+    "forecast_end": "2026-12-20",
+    "projected_night_orders": 14152.0,
+    "historical_weekly_average": 3667.875,
+    "projected_weekly_average": 3538.0,
+    "projected_total_gmv": 6722976.325863026,
+    "projected_total_contribution_margin": -341162.2448491303,
+    "validation_mae": 9.122448979591836,
+    "validation_wape_pct": 7.15486194477791,
+    "bootstrap_samples": 2000,
+    "validation_folds": 4,
+    "uncertainty_method": "Centred weekly residual block bootstrap",
+    "validation_status": "PASSED"
+}

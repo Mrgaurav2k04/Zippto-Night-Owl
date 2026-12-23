@@ -1,0 +1,15 @@
+column,conflicting_order_ids
+customer_id,0
+store_id,0
+rider_id,0
+city,1794
+created_at,1547
+source_system,1547
+status,0
+gmv,0
+discount,0
+delivery_fee,0
+promo_code,0
+promised_minutes,0
+delivered_minutes,0
+is_test,0

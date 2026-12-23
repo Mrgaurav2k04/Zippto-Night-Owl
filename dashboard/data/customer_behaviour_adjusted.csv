@@ -1,0 +1,2 @@
+population,model,adjusted_difference,ci_95_lower,ci_95_upper,p_value,observations,significant_5pct
+All assigned customers,Baseline-adjusted OLS (HC3),-0.03352435928172988,-0.0887856146694469,0.02173689610598714,0.2344332287133023,42000,False

@@ -1,0 +1,6 @@
+metric,treatment_mean,control_mean,standardised_mean_difference,absolute_smd,balance_status
+pre_orders,3.407574,3.414123,-0.002149,0.002149,Small imbalance
+pre_gmv,1961.779445,1972.910632,-0.006074,0.006074,Small imbalance
+pre_net_gmv,1925.288916,1938.373495,-0.007252,0.007252,Small imbalance
+pre_discounts,40.237191,40.534436,-0.004988,0.004988,Small imbalance
+pre_active,0.868187,0.857669,0.030584,0.030584,Small imbalance

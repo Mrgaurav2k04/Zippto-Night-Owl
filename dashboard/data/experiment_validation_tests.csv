@@ -1,0 +1,8 @@
+test,statistic,p_value,significant,interpretation
+Sample ratio mismatch,0.9146666666666666,0.33887923920748797,False,No significant difference detected
+City distribution balance,2.4061572696258606,0.49248947810412347,False,No significant difference detected
+Baseline balance: pre_orders,-0.22024504216871033,0.8256813902954209,False,No significant difference detected
+Baseline balance: pre_gmv,-0.6223378789630342,0.5337231001392619,False,No significant difference detected
+Baseline balance: pre_net_gmv,-0.7430764507899827,0.45743955618654997,False,No significant difference detected
+Baseline balance: pre_discounts,-0.5111222216057189,0.6092681635845776,False,No significant difference detected
+Pre-launch active customer balance,9.820672327514702,0.0017256125093098194,True,Significant difference detected
