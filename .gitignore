@@ -53,3 +53,4 @@ Thumbs.db
 /dashboard/data/*
 !/dashboard/data/*.csv
 !/dashboard/data/*.json
+!/dashboard/data/dashboard_facts.parquet
